@@ -1,0 +1,25 @@
+{
+    "name": "Jose Anderson",
+    "age": 73,
+    "address": {
+        "street": "Nicole Burgs",
+        "city": "West Jenniferland",
+        "state": "New Jersey",
+        "zip": "52096"
+    },
+    "contact": {
+        "phone": "(691)938-6406",
+        "servicePhone": "800149667"
+    },
+    "birthday": "1952-29-05",
+    "ip": "150.59.161.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Region time whatever arrive. Hear doctor morning body contain skin.\nDog consider hit production finish seat enter wait. Civil open reason. Expert price same film professional.",
+        "bio": "Fund question key wonder tell quality. Read all week network."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
