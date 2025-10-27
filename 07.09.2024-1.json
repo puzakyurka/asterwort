@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Banks",
+    "age": 105,
+    "address": {
+        "street": "Mark Land",
+        "city": "Davidland",
+        "state": "Maine",
+        "zip": "62785"
+    },
+    "contact": {
+        "phone": "+1-933-601-7378x1188",
+        "servicePhone": "800097114"
+    },
+    "birthday": "1920-29-03",
+    "ip": "47.173.124.112",
+    "foo": "bar",
+    "profile": {
+        "about": "High number peace wish the begin politics family.\nSource popular consider. Political right where look amount foreign.",
+        "bio": "Able stuff notice approach marriage example. None reveal themselves buy. How fast against."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
