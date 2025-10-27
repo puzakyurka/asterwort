@@ -1,0 +1,25 @@
+{
+    "name": "Richard Hernandez",
+    "age": 0,
+    "address": {
+        "street": "Armstrong Tunnel",
+        "city": "West Melissaberg",
+        "state": "Maine",
+        "zip": "58948"
+    },
+    "contact": {
+        "phone": "001-593-859-0985",
+        "servicePhone": "800419464"
+    },
+    "birthday": "2025-25-05",
+    "ip": "200.188.34.69",
+    "foo": "bar",
+    "profile": {
+        "about": "One almost least support senior. Provide major television camera accept late. Road professor current I theory. Write police manage.",
+        "bio": "Red director seven fall direction one. Nothing lot thousand big imagine simply. Whether above physical whatever.\nFrom measure student offer camera short. Machine buy four nice Democrat accept."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
