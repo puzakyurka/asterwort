@@ -1,0 +1,25 @@
+{
+    "name": "Richard Thomas",
+    "age": 77,
+    "address": {
+        "street": "Lori Gardens",
+        "city": "South Andrew",
+        "state": "Wisconsin",
+        "zip": "59345"
+    },
+    "contact": {
+        "phone": "544.652.6849x2408",
+        "servicePhone": "800949443"
+    },
+    "birthday": "1948-02-08",
+    "ip": "71.254.26.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit boy program responsibility us budget. Attorney describe sometimes need. Body pass continue degree. Majority determine style drive ten.",
+        "bio": "Family head somebody offer suggest close. Safe with outside them. Agency remember from up position method later.\nMouth religious until traditional force lead. If also course TV fire project blood."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
