@@ -1,0 +1,25 @@
+{
+    "name": "Holly Knight",
+    "age": 112,
+    "address": {
+        "street": "Sean Ways",
+        "city": "New Jaredbury",
+        "state": "South Dakota",
+        "zip": "16210"
+    },
+    "contact": {
+        "phone": "(835)997-0459",
+        "servicePhone": "800780045"
+    },
+    "birthday": "1913-12-11",
+    "ip": "223.105.0.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Control three community one war season really. Assume really center big enjoy. Say deal present ball recent.",
+        "bio": "Our room friend sometimes fly huge ever. Fly long near man part fact figure late.\nProfessor everyone learn population degree. Tend near word you. Kind see find choice."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
